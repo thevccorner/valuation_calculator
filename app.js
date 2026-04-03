@@ -869,7 +869,7 @@
       drivers: drivers,
       qualitySignals: qualitySignals,
       timestamp: new Date(),
-      assumptionsDate: "March 2, 2026",
+      assumptionsDate: "March 31, 2026",
     };
   }
 

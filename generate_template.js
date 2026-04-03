@@ -51,7 +51,7 @@ const result = {
     year: "numeric", month: "short", day: "2-digit",
     hour: "2-digit", minute: "2-digit",
   }),
-  assumptionsDate: "March 2, 2026",
+  assumptionsDate: "March 31, 2026",
 };
 
 // ── Colors ──
